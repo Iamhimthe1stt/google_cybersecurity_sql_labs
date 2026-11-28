@@ -7,7 +7,7 @@ MariaDB shell, SQL (`SELECT`, `FROM`, `WHERE`, `LIKE`, `%` wildcard)
 What I did
 1. Machines and operating systems
 Listed every machine with its operating system, then filtered to a single OS to find the machines needing an update.
-![Machines and OS](01-machines-os.png)
+![Machines and OS](01=machines-os.png)
 ![Machines filtered to OS 2](02-machines-os2.png)
 2. Employees by department
 Filtered the `employees` table by department to find the people in Finance and in Sales.
